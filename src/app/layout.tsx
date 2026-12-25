@@ -17,7 +17,7 @@ const outfit = Outfit({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#1a1a2e",
+  themeColor: "#0a192f",
 };
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -109,9 +109,16 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        <meta name="color-scheme" content="light only" />
       </head>
       <body className="min-h-screen flex flex-col bg-surface text-text transition-colors duration-300">
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem storageKey="dn-theme">
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="light"
+          enableSystem={false}
+          enableColorScheme={false}
+          storageKey="dn-theme"
+        >
           <Header lang={lang} dict={dict} />
           <main className="flex-1">{children}</main>
           <Footer lang={lang} dict={dict} />

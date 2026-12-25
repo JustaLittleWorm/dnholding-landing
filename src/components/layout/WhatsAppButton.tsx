@@ -3,7 +3,7 @@ import Link from "next/link";
 export function WhatsAppButton() {
   return (
     <Link
-      href="https://wa.me/905321136846"
+      href="https://wa.me/905335065534"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-[104px] right-0 z-50 flex items-center justify-center h-14 px-4 bg-white dark:bg-primary-dark shadow-[var(--shadow-large)] border border-border dark:border-white/10 border-r-0 rounded-l-3xl transition-transform hover:scale-105 duration-300 group gap-2"

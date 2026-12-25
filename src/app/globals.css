@@ -64,6 +64,7 @@
 
 /* ─── Light Theme (Default) ─── */
 :root {
+  color-scheme: light only;
   --background: #ffffff;
   --foreground: #0f172a;
 
@@ -119,6 +120,7 @@
 
 /* ─── Dark Theme ─── */
 .dark {
+  color-scheme: dark only;
   --background: #0a192f;
   --foreground: #f8fafc;
 
